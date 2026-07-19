@@ -4,6 +4,7 @@ import AppShell from "../components/AppShell";
 import ResultsTable from "../components/ResultsTable";
 import VoltageProfileChart from "../components/VoltageProfileChart";
 import LoadingBarChart from "../components/LoadingBarChart";
+import NetworkDiagram from "../components/NetworkDiagram";
 
 export default function TemplatesPage() {
   const [templates, setTemplates] = useState([]);
@@ -78,6 +79,11 @@ export default function TemplatesPage() {
                   </p>
                 </div>
               </div>
+            </div>
+
+            <div className="section">
+              <p className="section-label">Network Diagram</p>
+              <NetworkDiagram buses={result.buses} lines={result.lines} transformers={result.transformers} />
             </div>
 
             <div className="section">
